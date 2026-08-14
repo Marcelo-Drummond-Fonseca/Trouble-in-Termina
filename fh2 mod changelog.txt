@@ -1,0 +1,307 @@
+Mechanics:
+Destroying a body part now gives you RUSH until your next action. It allows the character to change equipment without wasting their turn, their atk and matk is increased by 50% and their accuracy by 25%.
+Sylvian Circles now also remove heroin withdrawal.
+There is now Logic affinity. You gain 1 Logic Affinity each time you connect a telelectroscope. Logic Skills are Short Circuit -> Moth Swarm -> Red Arc
+Status effects from affecting the enemy, such as blindness2 and head vulnerability, now apply immediately instead of at the end of the turn.
+Cutting off enemy legs reduces their agility proportionally to how many legs are cut. With all legs cut off, their agility is halved.
+Rebalanced Rev bonuses, and made them work with several other spells and offensive skills. Rev 1: 1.3x -> 1.2x; Rev 2: 1.4x -> 1.6x; Rev 3: 1.4x twice -> 1.2x twice
+The Gull Bros can now become active in normal mode. The hexen in the orphanage works the same way it does in maso mode.
+Guarding now lasts until the start of your next turn instead of until end of turn. This means some attacks that happen after the end of the turn (notable the Heartless one's bloodrose assault, all of the Valkyrie's attacks and the Centaur's Stampede) can now be guarded.
+You have access to the hexen skill tree for each character's soul in your party, not just your own.
+
+ITEMS: 
+Added Skill Books that can teach many of the skills you can learn in the hexen.
+Made Skin Bibles rarer to obtain, but you can now get a guaranteed Skin Bible from Father Hugo's room in the orphanage (if it doesn't get burnt...)
+When drawing a ritual circle, the Chalk is now consumed.
+The strongest accessories are now rarer to find, but can be bought from the radiating one for Pearls.
+Purifying Talismans are now much harder to come across.
+Molded Doll Magic Attack bonus 6 -> 10
+Guardian Cameo now also helps protect against magic attacks.
+Smelter Key now makes you immune to burning (And small burning from scorched earth). Additionally, you can now get the smelter key without having the talking board, but you'll have to beat a spirit for it.
+One-Winged Necklacees now increase agility by 1
+Blue Noctuid necklace now keeps the physical damage reduction in addition to gaining tha magical damage reduction, and increases agility by 2.
+Made the Fluted Armor and Shield of the Four stronger
+Hardened Heart now increases max HP by 25 instead of its previous effect.
+The Wheelchair now gives agility +3. Without it, Olivia has 7 base agility.
+Yggaegetsu amulet: +15% crit rate -> +25% crit rate
+Makeshift Armor and Makeshift Full Armor have lower agility reduction
+Pinecone Pig increases agility by 1.
+New Sources of Rust Pearls: The woman where Betel's stone used to be, looting the janitor, decrepit priests, Hugo, The Tormented One, needles, stiches, pocketcat, and moonscorched contestants.
+Killing The Tormented One now gives you the Tormented Soul.
+The Chainmail Dress in the Department store can now only be acquired on Day 1 Morning or Afternoon.
+Can now obtain cloth fragments and clothes from the racks at MODA.
+Kefer now also sells a Salmonsnake Rune, leechmonger Ring and two random skill books. Prices were also changed. You'll have a hard time buying even one of the great items, much less two.
+Fridges now can give many different food items and alcohol. They still have a decent likelihood of giving white vials.
+Party members now refuse to get bonesawed unless they are infected, or if they are infected and you have a green herb.
+By sacrificing specific heads to the tainted one, you can now get "boss souls", similar to FH1. The boss souls are currently the Woodsman, Janitor, Needles, Stitches, Centaur, Rancid and Gull Bros
+The Radiating One now has a new shop system, each time you summon him giving 5 random options, including 1 weapon, 1 armor piece, 1 offensive accessory, 1 defensive accessory and 1 skill book.
+Saw Blade used in combat causes small bleeding and deals damage comparable to the Ornament Lantern
+Pipe Bombs now deal fire damage and deal extra damage to doors
+You now get the Shield of the Four by giving just the Woodsman's head. Giving the Priest's head gives a Pinecone Pig, and giving both gives six moonscorched heads.
+
+CHARACTERS:
+As party members, all contestants keep a core skill they always have, but their other skills may vary.
+Levi:
+- As a party member, has gun proficiency, one random skill (among: order, charge; order, defend; executioner or marksmanship) and one random stat buff (+25 hp, +20 atk or +2 agility)
+Marina:
+- When joining in the church, Marina may give you a skin bible.
+- As a party member, has Engrave, one random offensive skill (among Blood Sword, Pyromancy Trick and Hurting), and one random support skill (among Pheromones, Rot, Advanced occultism or Warding Sigil)
+- Marina now shouldn't disappear if opening the door to her room on Day 1 Afternoon? Kinda untested.
+Daan:
+- As a party member, always has diagnosis. Two random skills among (Precision stance, Analyze) and (Magna-medicinal, loving whispers)
+- When joining in the apartments, joins with two blue vials and a cloth fragment
+- Daan can no longer use 2H weapons, and has slightly reduced base accuracy.
+Abella:
+- As a party member, joins with a Short Circuit, a random combat skill (among Wrench Toss, War Cry and Bloodlust), and a random crafting skill (among Weapon, Bullet, Trap or Explosives)
+- Joins with several spare parts in the tunnel.
+- As a playable character, Abella now also gets the choice to start with Bulletcraft instead of Trapcraft or Weaponcraft.
+O'saa:
+- As a party member, joins with Hurting, Spice Forge and a random skill (Among Meditation, La Danse Macabre and Advanced Occultism).
+Marcoh:
+- As a party member, starts with bare fisted proficiency, adrenaline rush, one of (counter stance, fast stance or bob and weave) and one of (+25 hp, +20 atk or +2 agility)
+Karin:
+- Joins with 7 9mm bullets
+- As a party member, can use Talk, and joins with Lockpicking and one of (Steal, Marksmanship, Escape Plan or Diplomacy) and one of (Persuade, Intimidate)
+- Karin has stronger starting choices. She can now learn Diplomacy on her second choice. And on her last choice, if you choose to stock up on self-defence items and you stole the pistol earlier, you also learn gunslinger.
+Olivia:
+- Has 7 base speed, but the Wheelchair gives +3. Be careful not to get caught out of position.
+- You can get some exclusive items from Olivia's crafting skills if you talk to her on the train on day 2 morning or afternoon
+- You can now find a Foldable Wheelchair in Prehevil on day 1. This allows you to recruit Olivia early. (It's in the Old Hotel)
+- Olivia as a party member now has Undergrowth Awareness, helping you collect more stuff. She also gets a random skill among (roots that reap, Photosynthesis and poison tip) and a random  crafting skill among (Advanced Botanism, Toxicology)
+Henryk:
+- Henryk now gives you a "+" cooked food once per time slot when saved.
+Tanaka:
+August:
+Paav:
+Caligura:
+- You can now buy stuff from Caligura on day 1 (even if you took the map). If you do, he also sells you stuff on day 2 after the Levi and Henryk encounters.
+Samarie:
+-On the morning of Day 3, if you have Marina in your party and saved Samarie, you can sacrifice her to increase your affinity with Alll-mer, Gro-goroth or Rher.
+Other:
+- Black Kalev is now much stronger. He has 20 speed at base, and each idol you mold increases his damage output by 10.
+- Made Necromancy Villagers able to use Blunt and Dagger weapons
+- Made necromancy Ghouls able to use Blunt, Dagger and Guns. (Currently uses same attacking animation as the punch, and no ammo events for guns)
+
+WEAPONS: (Reminder: Base Hit Rate is 97%, and base Crit Rate is 5%)
+Knife 10% chance to cause small bleeding.
+Officer Sword attack 35 -> 40, 20% chance to cause small bleeding.
+Rusty Pipe attack 29 -> 35, Hit Rate -15%, Confuse Chance 25% -> 50%, deals 20% extra damage to heads and legs.
+Mauler Attack 70 -> 85, Hit Rate -12%, Crit Rate +5%, Confuse 25%, Bleed 25%
+Scalpel Attack 29 -> 20, Crit Rate +15%
+Axe Attack 36 -> 65, Hit Rate -30%, also deals Blunt damage in addition to slashing. 30% chance to cause small bleeding. Deals 20% extra damage to heads.
+Kassara Attack 35 -> 30, Hit Rate -2%, Crit Rate +10%, 100% chance to cause small bleeding. Deals 20% extra damage to arms and legs.
+Bayonet 20% chance to cause small bleeding.
+Rifle Attack 46 -> 80, 100% chance to cause small bleeding.
+Trenchgun Attack 50 -> 80, -30% hit rate, 100% chance to cause small bleeding, 50% chance to cause bleeding. Hits all targets
+Pistol Attack 35 -> 45, 50% chance to cause small bleeding.
+Pipe Wrench Attack 34 -> 35
+Sandman's Kiss Attack 38 -> 40
+Reaper's Rake Attack 40 -> 60, 100% chance to cause small bleeding, 60% chance to bleed, Now requires 3 sickles instead of 4. Hit Rate -5%
+Lantern Flail Attack 40 -> 60, Hit Rate -5%
+Meat Grinder Attack 35 -> 25,  Hit Rate -10%
+Gaelian Greatsword Attack 60 -> 80, Also deals Blunt, 25% chance to confuse, 25% chance to cause small bleeding.
+Meat Mallet Attack 36 -> 40, Hit Rate -7%, Crit Rate +15%
+Iron Spear Attack 36 -> 55, 30% chance to cause small bleeding.
+Sergal Spear Attack 72 -> 100, Hit Rate -5%, 15% chance to cause small bleeding.
+Blood Sword 25% Bleed chance. Also does slashing damage
+Longinus Attack 60 -> 80, 25% Bleed chance. Also does Piercing Damage.
+Miasma Attack 80, 25% chance to cause small bleeding, 50% chance to cause toxic. Can be obtained by destroying it during the moonless fight.
+Sabbath Attack 38 -> 40, Crit Rate + 5% 25% chance to cause small bleeding, 50% chance to burn
+Black Steel Attack 58 -> 50, Crit Rate +18% -> +25%, 15% chance to cause small bleeding.
+
+SKILL CHANGES:
+Melee/Gun/Bare-Fisted Proficiency: In addition to accuracy, also increases attack by 15% and crit rate by 11%
+Hurting now deals 350 damage at base. It deals 500 damage at base to arms and legs.
+Lunar Meteorite Sanity cost 40 ->50, base damage massively increased, and is Blunt in addition to otherworldly
+Lunar Storm base damage massively increased, and is Blunt in addition to Otherworldly
+Red Arc is no longer "Certain Hit", it now uses the magical attack formula, and is typeless.
+Mischief of rats had its stun chance slightly reduced (80% -> 75%)
+Black Smog had its damage reduced
+Moth Swarm now deals a lot more damage, but the healing remains consistent with before.
+Order, Charge now attacks the last enemy the character attacked (prefers slot 1 if not applicable, which is usually the torso) and costs 30 Mind.
+Chains of Torment now deals a lot more damage and applies Severe Bleeding (exclusive to it)
+Blood Sword and Longinus now can be put on any ally, not just the user. The ally that receives it will attack with it immediately, and it can be put on the blood golem.
+All the stat+1 skills have been buffed. Agility went from +1 to +2; Attack and mAttack went from +1 to +20, Defense is now 10% reduction per stack, and mdef is now 15% reduction per stack.
+Engrave was also buffed. Agility remained the same, attack and matk are now +50, defense is now 75% instead of 85%, mdefense is now 60% instead of 70%, Max Mind is now +50.
+Bloodlust now still alows you to choose how to act, it just disallows using skills or guarding. The chance that it breaks from damage is also lower.
+War Cry now also gives the user a 10% physical damage reduction and a 10% attack increase.
+Precision Stance now also gives the user a large crit rate bonus.
+Pipe Bombs deal extra damage to doors and legs.
+Lowered the buff from La Danse Macabre
+Marksmanship now also gives a much higher chance of hitting heads when using pistols or rifles in combat
+Perfect guard now also gives reduced physical damage, as the description implies
+Greater Meditation now functions, and also gives reduced magical damage received.
+Meditation, Greater Meditation and Perfect Guard should now work as intended.
+Bury The Trauma now properly heals Mind, not Body.
+Significantly sped up the rate at which brain and heart flowers grow.
+Photosynthesis and Greater Photosynthesis now also recover mind and hunger, at a slower rate than body.
+En Garde now prioritises attacking the torso.
+Warding Sigil now creates sigils in a 3x3 area centered on you.
+Killing Intent now makes several weak enemies hesitate on the first turn of combat (Villagers, Moonscorched, Headless, Fecal Hounds, Cherubs, Riflement, some contestants less used to danger)
+Added the NG+ and the new Sylvian spells to the Spice Forge
+Sisu is now a passive skill.
+Some of the mastery over vermin rats give rarer consumable items
+Persuade now gives earlier recruitments for Karin, Daan and Marina.
+Diagnosis now increases your Item and Skill healing by 50%
+Medicinal now gives a small amount of healing, and can also heal lost arms and legs.
+Mind Read is now automatically used in combat when using talk. It gives a small bonus to hit, crit and evasion until your next turn.
+Using Inverse Crown of Thorns while you have Resurrection will give an all stats buff.
+
+NEW SKILLS:
+Low Sweep added as part of Henryk's skill tree. It does a high damage physical attack against all "low" areas of the enemy's body.
+Counter-magic added as part of Samarie's skill tree. It has unique effects against several enemies, otherwise it gives magic defense up. It can also be used in the orphanage door and the lamp that spawns the Poes.
+Greater Blood Magic added as part of Samarie's skill tree. It gives the "greater" version of Hurting, blood Golem, Necromancy and Blood Sword, If you have them. Greater Necromancy doesn't change how necromancy works, but it allows you to control the ghouls in combat.
+Order, Defend makes all characters guard. They still get their turns afterwards. It also Just Guards coin flip attacks.
+Resurrection, a tier 3 Alll-Mer skill that revives you at full HP once when you die.
+Hardening, a tier 2 Sylvian skill that increases physical and magical defense for 1 target.
+Caressing touch, a tier 3 Sylvian skill that heals and grants regen to 1 target.
+Bulletcraft, an Abella skill that allows you to craft bullets using gun powder and scrap metal.
+Flock of Crows, a tier 3 GOFAH skill that hits 3 times and can blind each time.
+
+STATUS EFFECTS: 
+"Concussed/Confusion" status now can last 1 or 2 turns, instead of always being 2 turns.
+Blindness now reduces accuracy by 50% instead of 75%.
+Blindness can no longer be applied directly to body parts: It can only be applied to the head.
+Nerfed all DOT effects. They deal slightly less damage than they dealt before. (Poison and Fire are now 4%, Bleeding is 5%, Toxic is 10%. The new Small bleeding is 2% and Severe Bleeding is 10%)
+Can't do shit (Used by booby traps, shotgun shots in the overworld, Olivia's ram, as well as several charge up attacks) now also makes the target take increased damage and have slightly reduced evasion.
+Concussion (The skip a turn status on players and on Wild Dagga) now always lasts 2 turns from 1-3.
+Fracture no longer goes from 80% to 96% max hp after hunger updates, and a few more things can cause it.
+The Furious state now does actually cause the enemy to do more damage, but only 15% more.
+Toxic/Poisoned as well as Regen/Greater Regen no longer stack. The stronger effect will take priority.
+
+ENEMIES (General):
+Most enemies had alterations to their damage type resistances/weaknesses. I won't list it in detail here, but generally:
+Slashing: Good against arms and heads, good against soft flesh, bad against hard substances.
+Piercing: Good against the torso and heads
+Blunt: Good against legs and heads, good against hard substances, bad against softer substances.
+Fire: Good against cloth and skin, bad against foes with armor.
+Otherworldly: Good against hard armor and filth, bad against mages and those more favored by gods.
+Most strong enemies have somewhat reduced HP on limbs and somewhat increased HP on the torso. This is to make the game less torso spam and lean more towards limb cutting, especially together with the RUSH and leg loss mechanics.
+The agility of many enemies is no longer fixed at 10. Some slower enemies like Ronteals and Neighbors had their agility reduced, while faster ones like Kaiser and Moonless had their agility increased. There are also enemies with varying agility depending on the limb, such as the Mechanical Dance with a slow torso and head but fast arms.
+Many boss enemies now die at 60% of their health instead of 75%. This makes them more resistant to DOTs.
+
+ENEMIES (Specific):
+Chaugnar can no longer be executed
+You can no longer skip Logic's second phase.
+Crimson Father no longer gets a free mind control when you use a "first" spell against it.
+
+Needles:
+- Arms now have 13 agility (left arm still acts last because its attacks are event-based)
+- Coin flip attack gives heroin effect in addition to paralysis, meaning you'll get heroin addiction.
+- Losing to Needles for the first time no longer removes your phobia and heroin addiction. It now GIVES you panophobia and heroin addiction.
+Gentleman:
+- Much stronger, especially the torso.
+- Arms now have 12 agility.
+- Now at the end of the dinner, he asks you for a food item. If you give anything other than a big food (goulash, mushroom stew, or one of the pies), he attacks you
+- Some extra variety depending on how you dealt with the dinner.
+- If you got into the fight before the dinner was finished, the left arm gets an extra action option that heals the gentleman
+- If you offered a food item correctly, then when you eventually start the fight with the gentleman he will begin with an attack, defense or evasion buff.
+- You can talk to offer him food. if you offer one of the food items as before, he'll heal himself, then hesitate for 2 turns.
+- When your arm is cut from Giant Knife, the gentleman will eat it at the end of his turn, recovering some hp.
+Chaugnar:
+- Much stronger, especially the torso.
+- Now takes 1 turn to charge doomsday trumpet, then uses it the next turn
+- If you deal 150 or more damage to the head while it charges doomsday trumpet, the attack will be canceled.
+- Can't use grasp of a giant multiple turns in a row
+Mechanical Dance:
+- arms have 20 agility, torso and head each have 2.
+- immune to bleeding and poison
+Judgement:
+- Now counters attacks on the right arm and head with Glass Shards.
+Giant:
+- Giant's head now alternates between going in and out of its socket. It only has the increased head evasion while in its socket.
+Pocketcat:
+- Becoming Pocketcat's chosen stuns you for longer and causes nausea as well.
+Weeping Scope:
+- Rapid fire now hits twice for slightly less damage.
+Mastermind:
+- All body parts get the beheaded wizard effect. This will probably one-shot you, so be careful
+- Mastermind's Eye now has 15 agility and can use All Seeing Eye
+- Mastermind only dies when the head dies. Killing the torso will automatically kill the legs and turn the arms into their phantom forms.
+Cocoon:
+- Slower
+- Cocoon now uses Engrave immediately at the start of combat. It happens after your pre-combat attacks, so a well placed (and perhaps lucky) application of spice forge might still allow you to skip the fight.
+Valkyrie:
+- Faster
+- Each leg uses Claws, no more Claws x2.
+- At the end of each turn, the torso and claws gain a different buff for each bellend that's still alive. When the corresponding bellend dies, the buff goes away.
+Platoon & Sylvian trooper:
+- Platoon now shows up on Ruined Streets even outside of maso mode
+- Heavy Mortar is now a fire attack
+- The Sylvian Trooper's left arm can now cast Pheromones, Hardening and Caressing Touch. It will always use them on the Platoon.
+Logic:
+- Phase 2 is now unskippable
+- On phase 1, Logic gets a defense buff (the one she normally gets) when at least one of her vents are up.
+Kaiser:
+- After the first turn, the legs begin using either Fast Stance or Defense Stance, buffing either agility or defense for the Kaiser. If he uses one, he loses the benefits of the other. Destroying the leg ends the buff.
+- Right arm now has 20 agility.
+- The left arm can now use Healing Whispers and, rarely, Black Orb.
+Heartless One:
+- Now gives you one free turn to prepare.
+- Destroying the head causes blindness on the rest of her limbs.
+- Arms have 15 agility, Wings have 20.
+- Bloodrose assault can now be guarded due to the Guard changes.
+Centaur:
+- Won't attack on turn 0 if you have "First" spells active.
+- Body parts other than the head now have 20 agility
+- You can blind it only by blinding both heads.
+- Can choose to either stampede or use leg attacks. 66% chance to stampede when having 4 legs, 33% with 3 legs, no chance with 2 or less legs.
+- Torso is immune to stun.
+Moonless:
+- Much tougher
+- Can now acquire Miasma by destroying it, just like the Black Steel
+- 20 agility on all body parts.
+- No longer lacks magical evasion while approaching.
+Rancid the Sergal:
+- Arms have slightly increased agilty
+- Much tougher
+- During his first fight, attacking his torso will end it much faster now, earlier than his arms. But you won't get the sergal spear that way.
+Rher:
+- Uses his coin flip attack if you have 5 or less Mind at the end of the turn. A single Betel's Stone won't save you anymore.
+- Excess Mind damage from All Seeing Eye is now dealt to the body.
+
+The contestants now get stronger as the days pass. Universally, they all get +50% HP on day 2 and +100% HP on day 3.
+Levi:
+- Levi's arms are faster.
+- On day 2, Levi now injects heroin at the end of his turn, and his shoot is upgraded to critical shot.
+- On day 3, Levi gets a coin flip attack, and his critical shot is upgraded to double tap.
+Marina (enemy):
+- At the start of combat, she'll engrave one of the six god symbols. Each one gives her different spells, and some give other buffs, though she always keeps pyromancy trick, black smog and flesh puppetry.
+- Flesh Puppetry now can also cause infection.
+Daan:
+- Daan's left arm is now much faster, at 20 agility.
+- Daan's right arm gets Loving Whispers on day 2, and Healing Whispers on Day 3.
+- On Day 3, Daan will take a pep pill at the start of combat.
+Abella:
+- On day 2, The right arm can now also throw saw blades and ornamental lanterns.
+- On day 3, the right arm can now cast Red Arc.
+O'saa:
+- All body parts get the beheaded wizard effect. This will probably one-shot you, so be careful
+- On day 2, uses First Mischief of Rats at start of combat.
+- On day 3, the right arm can use black orb.
+Marcoh:
+- All body parts have 12 agility
+- On day 2, the head starts using Bob and Weave and the left leg starts using counter stance.
+- On day 3, the right leg starts using fast stance.
+Karin:
+- Arms have 11 agility
+- On day 2, arms can also throw glass shards, and she gets a coin flip attack that causes hesitation.
+- On day 3, she gets a coin flip attack at the start of combat that causes confusion (the status that can cause attacks on allies or themselves)
+Olivia:
+- Can always use Drift Tackle. Drift tackle also has a chance to stun
+- Nettle Mist also causes can't do shit.
+- On day 2, gets access to roots that reap and has regen on her whole body
+- On day 3, gets access to moth swarm and has greater regen on her whole body
+Henryk:
+- On day 2, The right arm can now use Leg Sweep.
+- On day 3, Henryk can now eat food that buffs him.
+August:
+- On day 3, August gets War cry, making it so you can attack only his torso.
+Pav:
+- No unique changes. Bro decided to be alone when his skills are all about having friends.
+Caligura:
+- On day 2, now makes the party hesitate at start of combat and gets a pipe bomb coin flip attack.
+Samarie:
+- Summons a blood sword on her left arm at the end of the first turn
+- On day 2, can use Lunar Meteorite with the right arm
+- On day 3, can use Lunar Storm with the right arm.
