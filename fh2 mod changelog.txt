@@ -1,3 +1,24 @@
+V1.0.1
+- Added an Ending D: Escape. It unlocks by interacting with the front of the train while all telelectroscopes are active.
+- Made it possible to enter the Tower with other party members by activating all three Telelectroscopes. This lets you save more people on ending B.
+- Gull Bros now spawn faster the more progress you've made (Progress includes collecting effigies and activating telelectroscopes)
+- Added a new head and soul for Father Hugo and the Pocketcat
+- Proficiency skills now also give +3 attack speed with the relevant weapons (Added to agility when doing a regular attack with that weapon), but give a slightly lower attack boost (15% -> 10%)
+- Donnovan's house's secret spot now gives you a random book instead of a guaranteed Vinushka Skin Bible
+- Removed the debug tile with the bolt cutters at the start of the game.
+- O'saa now gets a Pinecone Pig instead of a Small Thing's Amulet in his intro, and doesn't get 125 body anymore.
+- Daan now gets one additional skill choice in his intro among Diagnosis or Precision stance.
+- Slightly changed party member Marina's starting random skills (Added Rot to the first pool, replaced Rot with Counter-magic on the second pool)
+- Made it possible to get Gun Powder from utility shelves.
+- Fixed a bug where the character became invisible after a certain point in the Mayor cutscene.
+- Fixed a visual bug in the hexen when learning Short Circuit
+- Fixed a bug where the Janitor didn't drop his Kassara in the intro.
+- Fixed a bug where Moth Swarm could still be obtained from the hexen the old way
+- Fixed a bug that gave several modded spells when using spice forge.
+
+
+V1.0.0
+
 Mechanics:
 Destroying a body part now gives you RUSH until your next action. It allows the character to change equipment without wasting their turn, their atk and matk is increased by 50% and their accuracy by 25%.
 Sylvian Circles now also remove heroin withdrawal.
@@ -41,6 +62,7 @@ You now get the Shield of the Four by giving just the Woodsman's head. Giving th
 
 CHARACTERS:
 As party members, all contestants keep a core skill they always have, but their other skills may vary.
+Party members also no longer consent to having their limbs cut off with a bonesaw, unless they're infected and you don't have a green herb.
 Levi:
 - As a party member, has gun proficiency, one random skill (among: order, charge; order, defend; executioner or marksmanship) and one random stat buff (+25 hp, +20 atk or +2 agility)
 Marina:
